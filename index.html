@@ -1,157 +1,126 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Perfil académico del Dr. Octavio José Obregón Díaz, profesor e investigador de la Universidad de Guanajuato.">
-  <meta name="theme-color" content="#17384b">
-  <title>Dr. Octavio José Obregón Díaz | Academic Profile</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Octavio Obregón</title>
+<meta name="description" content="Página académica de Octavio Obregón, Departamento de Física, Campus León.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfbfa;--fg:#1f2328;--muted:#5d6670;--line:#e3e5e8;--accent:#1d5c63;--maxw:760px}
+@media (prefers-color-scheme:dark){:root{--bg:#15191c;--fg:#e8eaec;--muted:#9aa4ad;--line:#2b3238;--accent:#6fc2c9}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 "Source Serif 4",Georgia,serif}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+a:hover,a:focus-visible{border-bottom-color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header,main,footer{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 32px;padding-top:36px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.brand{font-weight:600;font-size:1.05rem;color:var(--fg)}
+nav{font-family:Inter,system-ui,sans-serif;font-size:.95rem;display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:var(--muted);padding:4px 0;border-bottom:2px solid transparent}
+nav a[aria-current="page"]{color:var(--fg);border-bottom-color:var(--accent)}
+main{padding-top:48px;padding-bottom:64px;min-height:60vh}
+section[hidden]{display:none}
+h1{font-size:2.4rem;line-height:1.2;margin:0 0 6px;font-weight:600}
+h2{font-size:1.3rem;margin:44px 0 12px;font-weight:600}
+.sub{color:var(--muted);margin:0 0 32px}
+.intro .sub{font-size:.85rem}
+.intro{display:block}
+.photo{display:block;width:180px;aspect-ratio:1;border-radius:50%;background:var(--line);object-fit:cover;margin:0 0 28px}
+.links{font-family:Inter,system-ui,sans-serif;font-size:.92rem;display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line)}
+ul.plain li:last-child{border-bottom:1px solid var(--line)}
+.date{font-family:Inter,system-ui,sans-serif;font-size:.88rem;color:var(--muted);padding-top:4px}
+.btn{display:inline-block;font-family:Inter,system-ui,sans-serif;font-size:.95rem;border:1px solid var(--accent);padding:8px 16px;border-radius:4px}
+.btn:hover{background:var(--accent);color:var(--bg)}
+footer{padding-top:20px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--muted);font-family:Inter,system-ui,sans-serif;font-size:.85rem}
+@media (max-width:620px){.photo{width:140px}ul.plain li{grid-template-columns:1fr;gap:0}h1{font-size:2rem}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Octavio José Obregón Díaz">OJO<span>.</span></a>
-      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#profile" data-es="Semblanza" data-en="Profile">Semblanza</a>
-        <a href="#career" data-es="Trayectoria" data-en="Career">Trayectoria</a>
-        <a href="#research" data-es="Investigación" data-en="Research">Investigación</a>
-        <a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
-      </div>
-      <div class="language-switch" aria-label="Language selector">
-        <button class="lang active" data-lang="es" aria-pressed="true">ES</button>
-        <span>/</span>
-        <button class="lang" data-lang="en" aria-pressed="false">EN</button>
-      </div>
-    </nav>
-  </header>
+<header>
+  <a class="brand" href="#acerca">Octavio Obregón</a>
+  <nav aria-label="Principal">
+    <a href="#acerca">Acerca</a>
+    <a href="#publicaciones">Publicaciones</a>
+    <a href="#cv">CV</a>
+  </nav>
+</header>
 
-  <main id="main">
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow" data-es="FÍSICA · GRAVITACIÓN · COSMOLOGÍA" data-en="PHYSICS · GRAVITATION · COSMOLOGY">FÍSICA · GRAVITACIÓN · COSMOLOGÍA</p>
-          <h1>Dr. Octavio José<br>Obregón Díaz</h1>
-          <p class="lead" data-es="Profesor e investigador<br>Departamento de Física · División de Ciencias e Ingenierías<br>Universidad de Guanajuato"
-             data-en="Professor and researcher<br>Department of Physics · Division of Sciences and Engineering<br>University of Guanajuato">Profesor e investigador<br>Departamento de Física · División de Ciencias e Ingenierías<br>Universidad de Guanajuato</p>
-          <div class="hero-actions">
-            <a class="button primary" href="assets/cv-octavio-obregon-diaz.pdf" target="_blank" rel="noopener" data-es="Consultar CV (PDF)" data-en="View CV (PDF)">Consultar CV (PDF)</a>
-            <a class="button secondary" href="#research" data-es="Áreas de investigación" data-en="Research areas">Áreas de investigación</a>
-          </div>
-        </div>
-        <aside class="hero-note">
-          <span class="note-label" data-es="AFILIACIÓN ACADÉMICA" data-en="ACADEMIC AFFILIATION">AFILIACIÓN ACADÉMICA</span>
-          <strong data-es="Universidad de Guanajuato" data-en="University of Guanajuato">Universidad de Guanajuato</strong>
-          <p data-es="Departamento de Física<br>División de Ciencias e Ingenierías, Campus León"
-             data-en="Department of Physics<br>Division of Sciences and Engineering, León Campus">Departamento de Física<br>División de Ciencias e Ingenierías, Campus León</p>
+<main>
+  <!-- ACERCA -->
+  <section id="acerca">
+    <div class="intro">
+      <img class="photo" src="foto.jpg" alt="Retrato de Octavio Obregón" onerror="this.style.display='none'">
+      <div>
+        <h1>Octavio Obregón</h1>
+        <p class="sub">Profesor-Investigador · Campus León, División de Ciencias e Ingenierías, Universidad de Guanajuato</p>
+        <p>Escribe aquí una breve presentación: tus líneas de investigación, los proyectos en curso y los temas en los que reciben estudiantes. Dos o tres párrafos son suficientes.</p>
+        <div class="links">
           <a href="mailto:octavio@fisica.ugto.mx">octavio@fisica.ugto.mx</a>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section container" id="profile">
-      <div class="section-heading"><p class="eyebrow" data-es="PERFIL" data-en="PROFILE">PERFIL</p><h2 data-es="Semblanza académica" data-en="Academic profile">Semblanza académica</h2></div>
-      <div class="prose">
-        <p data-es="El Dr. Octavio José Obregón Díaz es profesor e investigador del Departamento de Física de la Universidad de Guanajuato. Obtuvo la Licenciatura en Física en la Universidad Nacional Autónoma de México en 1969 y el grado de Doctor Rerum Naturalium en la Universidad de Konstanz, Alemania, en 1973."
-           data-en="Dr. Octavio José Obregón Díaz is a professor and researcher in the Department of Physics at the University of Guanajuato. He received his bachelor's degree in Physics from the National Autonomous University of Mexico in 1969 and the degree of Doctor Rerum Naturalium from the University of Konstanz, Germany, in 1973.">El Dr. Octavio José Obregón Díaz es profesor e investigador del Departamento de Física de la Universidad de Guanajuato. Obtuvo la Licenciatura en Física en la Universidad Nacional Autónoma de México en 1969 y el grado de Doctor Rerum Naturalium en la Universidad de Konstanz, Alemania, en 1973.</p>
-        <p data-es="Su trayectoria académica comprende actividades de investigación, docencia, dirección y coordinación académica. Sus trabajos han abordado temas de gravitación, supergravedad, cosmología cuántica y modelos cuánticos de la materia y su evolución en el Universo."
-           data-en="His academic career encompasses research, teaching, leadership, and academic coordination. His work has addressed gravitation, supergravity, quantum cosmology, and quantum models of matter and its evolution in the Universe.">Su trayectoria académica comprende actividades de investigación, docencia, dirección y coordinación académica. Sus trabajos han abordado temas de gravitación, supergravedad, cosmología cuántica y modelos cuánticos de la materia y su evolución en el Universo.</p>
-      </div>
-      <div class="stats">
-        <div><strong>138</strong><span data-es="artículos de investigación con arbitraje internacional" data-en="peer-reviewed research articles">artículos de investigación con arbitraje internacional</span></div>
-        <div><strong>44</strong><span data-es="tesis dirigidas: 15 doctorales, 18 de maestría y 11 de licenciatura" data-en="supervised theses: 15 doctoral, 18 master's, and 11 bachelor's">tesis dirigidas: 15 doctorales, 18 de maestría y 11 de licenciatura</span></div>
-        <div><strong>1973–</strong><span data-es="trayectoria académica universitaria, según el CV" data-en="university academic career, as stated in the CV">trayectoria académica universitaria, según el CV</span></div>
-      </div>
-      <p class="small muted" data-es="Cifras y datos tomados del CV resumido, noviembre de 2026." data-en="Figures and information are taken from the abridged CV, November 2026.">Cifras y datos tomados del CV resumido, noviembre de 2026.</p>
-    </section>
-
-    <section class="section alt" id="career">
-      <div class="container">
-        <div class="section-heading"><p class="eyebrow" data-es="FORMACIÓN Y EXPERIENCIA" data-en="EDUCATION & EXPERIENCE">FORMACIÓN Y EXPERIENCIA</p><h2 data-es="Trayectoria académica" data-en="Academic career">Trayectoria académica</h2></div>
-        <div class="timeline">
-          <article><span class="date">1973</span><div><h3 data-es="Doctor Rerum Naturalium" data-en="Doctor Rerum Naturalium">Doctor Rerum Naturalium</h3><p data-es="Universidad de Konstanz, Alemania. Tesis: “A class of exact cosmological solutions in the scalar tensor theory of gravitation”."
-          data-en="University of Konstanz, Germany. Thesis: “A class of exact cosmological solutions in the scalar tensor theory of gravitation”.">Universidad de Konstanz, Alemania. Tesis: “A class of exact cosmological solutions in the scalar tensor theory of gravitation”.</p></div></article>
-          <article><span class="date">1969</span><div><h3 data-es="Licenciatura en Física" data-en="Bachelor's degree in Physics">Licenciatura en Física</h3><p data-es="Facultad de Ciencias, Universidad Nacional Autónoma de México. Tesis sobre perturbaciones gravitacionales debidas a choques elásticos en teoría de Birkhoff."
-          data-en="Faculty of Sciences, National Autonomous University of Mexico. Thesis on gravitational perturbations due to elastic collisions in Birkhoff's theory.">Facultad de Ciencias, Universidad Nacional Autónoma de México. Tesis sobre perturbaciones gravitacionales debidas a choques elásticos en teoría de Birkhoff.</p></div></article>
-          <article><span class="date">1992–</span><div><h3 data-es="Universidad de Guanajuato" data-en="University of Guanajuato">Universidad de Guanajuato</h3><p data-es="Profesor Titular “C” de tiempo completo, de acuerdo con el CV."
-          data-en="Full-time Professor “C”, according to the CV.">Profesor Titular “C” de tiempo completo, de acuerdo con el CV.</p></div></article>
-          <article><span class="date">1974–1992</span><div><h3 data-es="Universidad Autónoma Metropolitana, Unidad Iztapalapa" data-en="Metropolitan Autonomous University, Iztapalapa Unit">Universidad Autónoma Metropolitana, Unidad Iztapalapa</h3><p data-es="Profesor Titular “C” de tiempo completo." data-en="Full-time Professor “C”.">Profesor Titular “C” de tiempo completo.</p></div></article>
-          <article><span class="date">1973–1974</span><div><h3 data-es="Instituto de Astronomía, UNAM" data-en="Institute of Astronomy, UNAM">Instituto de Astronomía, UNAM</h3><p data-es="Investigador Titular “A”." data-en="Researcher “A”.">Investigador Titular “A”.</p></div></article>
+          <a href="https://scholar.google.com/" rel="noopener">Google Scholar</a>
+          <a href="https://inspirehep.net/" rel="noopener">INSPIRE</a>
+          <a href="https://arxiv.org/" rel="noopener">arXiv</a>
+          <a href="https://orcid.org/" rel="noopener">ORCID</a>
         </div>
-        <p class="small muted" data-es="La cronología reproduce los periodos indicados en el CV resumido." data-en="The timeline follows the periods stated in the abridged CV.">La cronología reproduce los periodos indicados en el CV resumido.</p>
       </div>
-    </section>
+    </div>
 
-    <section class="section container" id="research">
-      <div class="section-heading"><p class="eyebrow" data-es="LÍNEAS DE TRABAJO" data-en="RESEARCH AREAS">LÍNEAS DE TRABAJO</p><h2 data-es="Investigación" data-en="Research">Investigación</h2></div>
-      <div class="cards">
-        <article class="card"><span>01</span><h3 data-es="Gravitación y supergravedad" data-en="Gravitation and supergravity">Gravitación y supergravedad</h3><p data-es="Estudios sobre aplicaciones de la supergravedad en cosmología y teorías de norma de la gravitación y supergravedad."
-          data-en="Studies on applications of supergravity in cosmology and gauge theories of gravitation and supergravity.">Estudios sobre aplicaciones de la supergravedad en cosmología y teorías de norma de la gravitación y supergravedad.</p></article>
-        <article class="card"><span>02</span><h3 data-es="Cosmología cuántica" data-en="Quantum cosmology">Cosmología cuántica</h3><p data-es="Investigaciones sobre modelos cosmológicos cuánticos supersimétricos y modelos de cosmología cuántica no conmutativa."
-          data-en="Research on supersymmetric quantum cosmological models and noncommutative quantum cosmology models.">Investigaciones sobre modelos cosmológicos cuánticos supersimétricos y modelos de cosmología cuántica no conmutativa.</p></article>
-        <article class="card"><span>03</span><h3 data-es="Modelos cuánticos de la materia" data-en="Quantum models of matter">Modelos cuánticos de la materia</h3><p data-es="Estudios sobre modelos cuánticos de la materia y su evolución en el Universo."
-          data-en="Studies of quantum models of matter and its evolution in the Universe.">Estudios sobre modelos cuánticos de la materia y su evolución en el Universo.</p></article>
-      </div>
-      <p class="small muted" data-es="Síntesis basada en la sección “Investigador y Académico” del CV." data-en="Summary based on the “Researcher and Academic” section of the CV.">Síntesis basada en la sección “Investigador y Académico” del CV.</p>
-    </section>
+  </section>
 
-    <section class="section alt" id="honors">
-      <div class="container">
-        <div class="section-heading"><p class="eyebrow" data-es="RECONOCIMIENTOS" data-en="RECOGNITION">RECONOCIMIENTOS</p><h2 data-es="Distinciones seleccionadas" data-en="Selected honors and awards">Distinciones seleccionadas</h2></div>
-        <ul class="honors">
-          <li><strong>1995</strong><span data-es="Premio a la Investigación Científica, Sociedad Mexicana de Física." data-en="Scientific Research Award, Mexican Physical Society.">Premio a la Investigación Científica, Sociedad Mexicana de Física.</span></li>
-          <li><strong>1999</strong><span data-es="Premio Estatal de Ciencias “Alfredo Duges”; Premio Nacional de Ciencias y Artes; elegido Fellow de la American Physical Society." data-en="“Alfredo Duges” State Science Award; National Prize for Arts and Sciences; elected Fellow of the American Physical Society.">Premio Estatal de Ciencias “Alfredo Duges”; Premio Nacional de Ciencias y Artes; elegido Fellow de la American Physical Society.</span></li>
-          <li><strong>2009</strong><span data-es="Premio Elsevier." data-en="Elsevier Award.">Premio Elsevier.</span></li>
-          <li><strong>2012</strong><span data-es="Investigador Nacional Emérito (SNI); Doctor Honoris Causa por la Universidad Autónoma Metropolitana; Premio al Desarrollo de la Física, Sociedad Mexicana de Física." data-en="Emeritus National Researcher (SNI); Doctor Honoris Causa from the Metropolitan Autonomous University; Physics Development Award, Mexican Physical Society.">Investigador Nacional Emérito (SNI); Doctor Honoris Causa por la Universidad Autónoma Metropolitana; Premio al Desarrollo de la Física, Sociedad Mexicana de Física.</span></li>
-          <li><strong>2016</strong><span data-es="Doctor Honoris Causa, Benemérita Universidad Autónoma de Puebla." data-en="Doctor Honoris Causa, Meritorious Autonomous University of Puebla.">Doctor Honoris Causa, Benemérita Universidad Autónoma de Puebla.</span></li>
-          <li><strong>2018</strong><span data-es="Doctor Honoris Causa, Universidad de Guanajuato." data-en="Doctor Honoris Causa, University of Guanajuato.">Doctor Honoris Causa, Universidad de Guanajuato.</span></li>
-        </ul>
-        <p class="small muted" data-es="Selección de reconocimientos incluidos en el CV; consulte el documento completo para la lista íntegra." data-en="A selection of honors listed in the CV; see the full document for the complete list.">Selección de reconocimientos incluidos en el CV; consulte el documento completo para la lista íntegra.</p>
-      </div>
-    </section>
+  <!-- PUBLICACIONES -->
+  <section id="publicaciones" hidden>
+    <h1>Publicaciones</h1>
+    <p class="sub">Artículos en revistas arbitradas y preprints.</p>
+    <h2>2026</h2>
+    <ul class="plain">
+      <li><span class="date">2026</span><span>Autores. <em>Título del artículo.</em> Revista, vol., pp. <a href="#">[DOI]</a> <a href="#">[arXiv]</a></span></li>
+    </ul>
+    <h2>2025</h2>
+    <ul class="plain">
+      <li><span class="date">2025</span><span>Autores. <em>Título del artículo.</em> Revista, vol., pp. <a href="#">[DOI]</a></span></li>
+    </ul>
+  </section>
 
-    <section class="section container" id="contact">
-      <div class="contact-panel">
-        <div><p class="eyebrow" data-es="CONTACTO" data-en="CONTACT">CONTACTO</p><h2 data-es="Departamento de Física" data-en="Department of Physics">Departamento de Física</h2><p data-es="División de Ciencias e Ingenierías, Campus León<br>Universidad de Guanajuato"
-          data-en="Division of Sciences and Engineering, León Campus<br>University of Guanajuato">División de Ciencias e Ingenierías, Campus León<br>Universidad de Guanajuato</p></div>
-        <a class="button primary" href="mailto:octavio@fisica.ugto.mx" data-es="Enviar correo" data-en="Send email">Enviar correo</a>
-      </div>
-    </section>
-  </main>
 
-  <footer><div class="container footer-inner"><span>© <span id="year"></span> Dr. Octavio José Obregón Díaz</span><span data-es="Universidad de Guanajuato · Departamento de Física" data-en="University of Guanajuato · Department of Physics">Universidad de Guanajuato · Departamento de Física</span></div></footer>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const toggle = document.querySelector('.menu-toggle');
-    const links = document.querySelector('.nav-links');
-    toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(open));
+  <!-- CV -->
+  <section id="cv" hidden>
+    <h1>Currículum vitae</h1>
+    <p class="sub">Versión resumida.</p>
+    <p><a class="btn" href="2026-CV_RESUMIDO.pdf">Descargar CV (PDF)</a></p>
+    <h2>Formación</h2>
+    <ul class="plain">
+      <li><span class="date">Año</span><span>Doctorado en … · Institución</span></li>
+    </ul>
+    <h2>Trayectoria</h2>
+    <ul class="plain">
+      <li><span class="date">Año – hoy</span><span>Profesor-Investigador · Universidad de Guanajuato, Campus León</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer>© <span id="y">2026</span> Octavio Obregón.</footer>
+
+<script>
+(function(){
+  var ids=["acerca","publicaciones","cv"];
+  function show(){
+    var h=(location.hash||"#acerca").slice(1);
+    if(ids.indexOf(h)<0)h="acerca";
+    ids.forEach(function(id){document.getElementById(id).hidden=(id!==h)});
+    document.querySelectorAll("nav a").forEach(function(a){
+      if(a.getAttribute("href")==="#"+h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
     });
-    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      links.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-    }));
-    document.querySelectorAll('.lang').forEach(button => button.addEventListener('click', () => {
-      const language = button.dataset.lang;
-      document.documentElement.lang = language;
-      document.querySelectorAll('[data-es][data-en]').forEach(element => {
-        element.innerHTML = element.dataset[language];
-      });
-      document.querySelectorAll('.lang').forEach(item => {
-        const active = item === button;
-        item.classList.toggle('active', active);
-        item.setAttribute('aria-pressed', String(active));
-      });
-      document.title = language === 'es'
-        ? 'Dr. Octavio José Obregón Díaz | Perfil académico'
-        : 'Dr. Octavio José Obregón Díaz | Academic Profile';
-    }));
-  </script>
+    window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange",show);
+  show();
+  document.getElementById("y").textContent=new Date().getFullYear();
+})();
+</script>
 </body>
 </html>
